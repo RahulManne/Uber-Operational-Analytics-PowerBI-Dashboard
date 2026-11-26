@@ -10,7 +10,7 @@
 
 ---
 
-# 3. Tech Stack
+# Tech Stack
 - I put this project together using:
 * 📊 **Power BI Desktop** – Built the multi-tab report (**Overview**, **Revenue**, **Vehicle's Info**, and **Riders Info**) using a custom layout, icons, and bookmarks.
 * 📁 **Power Query** – Cleaned up raw booking data, handled blank cancellation reasons, and sorted out vehicle categories like e-Bike.
@@ -20,13 +20,13 @@
 
 ---
 
-# 4. Data Source
+# Data Source
 * **Dataset:** Uber Ride booking data from **Kaggle** with trip details, vehicle types, booking statuses, distances, fares, ratings, and payment modes.
 * **Data Prep:** Cleaned missing/blank values, checked status and category filters, and set up date fields for month and quarter comparisons.
 
 ---
 
-# 5. Features / Highlights
+# Features / Highlights
 * **Revenue & Overview:** Shows key numbers like total booking value, completed rides, and how each vehicle type contributes to revenue.
 * **Month & Quarter Toggle:** Switch between monthly and quarterly views using slicers and buttons.
 * **Vehicle Info:** Compares ride volume, distance, and ratings across vehicle categories.
@@ -34,5 +34,5 @@
 
 ---
 
-# 6. Screenshots
+# Screenshots
 [Uber Dashboard Overview] (https://github.com/RahulManne/Uber-Operational-Analytics-PowerBI-Dashboard/blob/main/Snapshot%20of%20Uber-Operations%20Dashboard.png)
